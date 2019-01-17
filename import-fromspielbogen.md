@@ -1,4 +1,4 @@
-POST /wp-json/kkl/v1/leagues/koeln1/create_season
+`POST /wp-json/kkl/v1/leagues/koeln1/create_season
 {
 	"name": "Saison 2019",
 	"start": "2018-01-29 00:00:00",
@@ -68,4 +68,4 @@ POST /wp-json/kkl/v1/seasons/70/schedule
 			}	
 		]
 	}
-]
+]`
